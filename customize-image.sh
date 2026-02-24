@@ -45,7 +45,8 @@ Main() {
 			deb https://packagecloud.io/84codes/crystal/$ID $VERSION_CODENAME main
 			EOF
 			apt-get update
-			apt-get install -y crystal clang lld libsdl2-dev cargo rustc
+			apt-get install -y crystal clang lld libsdl2-dev rustup
+			rustup install stable
 			;;
 	esac
 } # Main
